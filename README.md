@@ -2,6 +2,8 @@
 
 Application web de prévention du stress et de santé mentale, réalisée pendant ma formation Concepteur Développeur d'Applications au CESI d'Arras.
 
+> Projet de formation terminé, qui n'est plus maintenu.
+
 ## Fonctionnalités
 
 - **Diagnostic de stress** fondé sur l'échelle de Holmes et Rahe, avec score, niveau de risque et historique
